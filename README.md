@@ -1,4 +1,4 @@
-# CyberGuard — Password Strength & Security Analyzer
+# CyberGuard — Password Strength and Security Analyzer
 
 CyberGuard is a browser-based password security tool that analyzes password strength, estimates entropy, detects predictable patterns, and generates random passwords and passphrases. It features a cybersecurity-focused dashboard with real-time feedback and privacy-conscious, client-side processing.
 
